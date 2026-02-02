@@ -1,0 +1,5 @@
+{
+  "name": "bionic-live-trading",
+  "description": "Enterprise-grade secure trading dashboard with middleman proxy architecture and anti-phishing protection.",
+  "requestFramePermissions": []
+}
